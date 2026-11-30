@@ -1,0 +1,23 @@
+{
+  "reviewedAt": "2026-11-30",
+  "sources": [
+    {
+      "path": "_/Portal Prancha/Atualização diária/2026-11-30-avisos.md",
+      "sha256": "5141fe1c7db9252f8992d2051f1c26862a7424c42e36e7bc327a8a472e18b5e0",
+      "scope": "Aviso encaminhado de 30/11 às 16h00: prioridades e formato informado para PFIS. Sem dados pessoais."
+    }
+  ],
+  "items": [
+    {
+      "id": "reviewed-pfis-w18-aviso-n2-30nov",
+      "subject": "pfis",
+      "week": 18,
+      "module": "Avisos T2A — PFIS N2",
+      "kind": "read",
+      "title": "PFIS em 1º/12: prioridades de revisão e duas dissertativas",
+      "body": "<p>Para a prova de PFIS de 1º de dezembro, o aviso encaminhado em 30/11 às 16h00 orienta revisar as aulas, o roteiro de estudos de vigilância epidemiológica e a última aula de imunização.</p><p>Prioridades destacadas: hesitação vacinal; acesso a imunobiológicos especiais; sistemas de notificação de problemas em imunização; conservação de vacinas; e espiritualidade.</p><p>O aviso informa que a avaliação vale 4 pontos e que as duas questões dissertativas terão maior peso. Não informa a pontuação individual nem a quantidade de questões objetivas.</p><p>Fonte: mensagem encaminhada pela representação no grupo T2A Avisos, lida em 30/11/2026. A autoria original não estava identificada no trecho consultado. Este recado orienta a revisão, sem substituir as aulas ou o roteiro completo.</p>",
+      "source": "_/Portal Prancha/Atualização diária/2026-11-30-avisos.md · aviso de 30/11 às 16h00",
+      "version": "2026-11-30.1"
+    }
+  ]
+}

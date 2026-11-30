@@ -1,6 +1,6 @@
 {
   "created": "2026-09-20",
-  "items": 3011,
+  "items": 3012,
   "duplicateCardsSkipped": 140,
   "bySubject": [
     {
@@ -111,7 +111,7 @@
       "name": "PFIS II",
       "description": "Epidemiologia · Saúde coletiva",
       "counts": {
-        "read": 10,
+        "read": 11,
         "mcq": 48,
         "written": 2,
         "recall": 86
@@ -123,7 +123,8 @@
         4,
         5,
         7,
-        17
+        17,
+        18
       ]
     },
     {
@@ -173,5 +174,5 @@
       ]
     }
   ],
-  "updated": "2026-11-25"
+  "updated": "2026-11-30"
 }
